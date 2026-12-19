@@ -11,7 +11,7 @@ jobs:
           java-version: 17
       - name: Construire
         run: |
-          unzip -o WolfTags.zip
+          unzip -o "*.zip" 
           cd WolfTags
           chmod +x gradlew
           ./gradlew assembleDebug
